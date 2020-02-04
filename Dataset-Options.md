@@ -8,4 +8,3 @@ Stock prices dataset:  https://www.kaggle.com/ehallmar/daily-historical-stock-pr
 * CDC:  https://data.cdc.gov/
 * UNOS (organ transplant): https://optn.transplant.hrsa.gov/data/organ-datasource/
 * SEER (cancer prevalence): https://seer.cancer.gov/data/
-* I have access to Medical School education data as well that we can use after going through IRB
