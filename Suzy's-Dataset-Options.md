@@ -7,7 +7,7 @@ https://archive.ics.uci.edu/ml/datasets/Contraceptive+Method+Choice
 Overall it would be great to use a dataset that is mixed between quantitative and categorical data.
 
 **Other data sources if needed:**
-CDC:  https://data.cdc.gov/
-UNOS (organ transplant): https://optn.transplant.hrsa.gov/data/organ-datasource/
-SEER (cancer prevalence): https://seer.cancer.gov/data/
-I have access to Medical School education data as well that we can use after going through IRB
+* CDC:  https://data.cdc.gov/
+* UNOS (organ transplant): https://optn.transplant.hrsa.gov/data/organ-datasource/
+* SEER (cancer prevalence): https://seer.cancer.gov/data/
+* I have access to Medical School education data as well that we can use after going through IRB
