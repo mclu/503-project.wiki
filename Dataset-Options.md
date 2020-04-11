@@ -2,6 +2,7 @@ Based on interest to do classification of simple text, it could be funny/interes
 https://www.kaggle.com/austinreese/trump-tweets
 
 Stock prices dataset:  https://www.kaggle.com/ehallmar/daily-historical-stock-prices-1970-2018
+https://www.kaggle.com/bencaunt1232/sp-500-index-past-69-years
 
 
 **Other data sources if needed:**
